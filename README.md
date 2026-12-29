@@ -5,8 +5,8 @@ A 3M-parameter language model that writes [JPEG XL art](https://jpegxl.info/art/
 is trained to write *valid random* programs, then tuned toward *beautiful* ones with RLHF on your
 own A/B picks.
 
-- Write-up: [nafty.is-a.dev/posts/jxl-art-rlhf](https://nafty.is-a.dev/posts/jxl-art-rlhf/)
-- Blind test in your browser (the model runs on your device): [nafty.is-a.dev/jxl-blind-test](https://nafty.is-a.dev/jxl-blind-test/)
+- Write-up: [naft.ing/posts/jxl-art-rlhf](https://naft.ing/posts/jxl-art-rlhf/)
+- Blind test in your browser (the model runs on your device): [naft.ing/jxl-blind-test](https://naft.ing/jxl-blind-test/)
 - Weights and the full RLHF run (every pick, image and snapshot): [huggingface.co/Nafty/jxl-art-rlhf](https://huggingface.co/Nafty/jxl-art-rlhf)
 
 ## How it works
